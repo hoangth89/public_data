@@ -1,0 +1,641 @@
+{
+  "meditation_groups": [
+    {
+      "id": "1",
+      "title": "Nhạc Thiền Tĩnh Tâm",
+      "description": "Nghe nhạc Phật giáo, thiền định",
+      "photo": "https://shophoatuoi68.com/upload/images/y-nghia-hoa/hoa-sen/hoa-sen-trang-4(1).jpg",
+      "meditations": [
+        {
+          "id": "2",
+          "title": "Liên hoa Tam bảo 1",
+          "description": "Bài nhạc giúp tĩnh tâm, thư giãn, thay đổi thái độ về cuộc sống, tình yêu và khơi gợi cảm hứng sống, học tập và cống hiến. Bài rất thích hợp để nghe và phát triển kỹ năng sống.",
+          "photo": "https://shophoatuoi68.com/upload/images/y-nghia-hoa/hoa-sen/hoa-sen-trang-4(1).jpg",
+          "gallery": [
+            "https://inkythuatso.com/uploads/thumbnails/800/2022/04/anh-dep-nhat-ve-phat-041109417-07-23-24-24.jpg",
+            "https://image.giacngo.vn/w770/Uploaded/2025/estnselxslt/2025_07_29/buddha-2799-9844.png"
+          ],
+          "audioUrl": "https://ph.tinhtong.vn/ftp/MP3%20Nhac/07%20Nhac%20Thien/Lien%20Hoa%20Tam%20Bao%20Cu/LienHoaTamBaoCu_01.mp3",
+          "category": "Liên Hoa Tam Bảo"
+        },
+        {
+          "id": "3",
+          "title": "Liên Hoa Tam Bảo 2",
+          "description": "Bài nhạc giúp tĩnh tâm, thư giãn...",
+          "photo": "https://media.tapchinghiencuuphathoc.vn/uploads/2024/07/tapchinghiencuuphathoc-kinh-dieu-phap-lien-hoa-bo-tat-quan-the-am-2.png",
+          "gallery": [
+            "https://inkythuatso.com/uploads/thumbnails/800/2022/04/anh-dep-nhat-ve-phat-041109417-07-23-24-24.jpg",
+            "https://image.giacngo.vn/w770/Uploaded/2025/estnselxslt/2025_07_29/buddha-2799-9844.png"
+          ],
+          "audioUrl": "https://ph.tinhtong.vn/ftp/MP3%20Nhac/07%20Nhac%20Thien/Lien%20Hoa%20Tam%20Bao%20Cu/LienHoaTamBaoCu_02.mp3",
+          "category": "Liên Hoa Tam Bảo"
+        },
+        {
+          "id": "1756626641905",
+          "title": "Liên Hoa Tam Bảo 3",
+          "description": "Bài nhạc giúp tĩnh tâm, thư giãn...",
+          "photo": "https://daibaothapmandalataythien.org/sites/default/files/images/thai-giao-theo-tinh-than-phat-giao-giup-be-thong-minh-tu-trong-bung-me-2.jpg",
+          "gallery": [
+            "https://inkythuatso.com/uploads/thumbnails/800/2022/04/anh-dep-nhat-ve-phat-041109417-07-23-24-24.jpg",
+            "https://image.giacngo.vn/w770/Uploaded/2025/estnselxslt/2025_07_29/buddha-2799-9844.png"
+          ],
+          "audioUrl": "https://ph.tinhtong.vn/ftp/MP3%20Nhac/07%20Nhac%20Thien/Lien%20Hoa%20Tam%20Bao%20Cu/LienHoaTamBaoCu_03.mp3",
+          "category": "Liên Hoa Tam Bảo"
+        },
+        {
+          "id": "1756626698448",
+          "title": "Liên Hoa Tam Bảo 4",
+          "description": "Bài nhạc giúp tĩnh tâm, thư giãn...",
+          "photo": "https://daibaothapmandalataythien.org/sites/default/files/images/thai-giao-theo-tinh-than-phat-giao-giup-be-thong-minh-tu-trong-bung-me-2.jpg",
+          "gallery": [
+            "https://inkythuatso.com/uploads/thumbnails/800/2022/04/anh-dep-nhat-ve-phat-041109417-07-23-24-24.jpg",
+            "https://image.giacngo.vn/w770/Uploaded/2025/estnselxslt/2025_07_29/buddha-2799-9844.png"
+          ],
+          "audioUrl": "https://ph.tinhtong.vn/ftp/MP3%20Nhac/07%20Nhac%20Thien/Lien%20Hoa%20Tam%20Bao%20Cu/LienHoaTamBaoCu_04.mp3",
+          "category": "Liên Hoa Tam Bảo"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Nghe Kinh Phật",
+      "description": "Nghe kinh Phật, tụng kinh tại gia",
+      "photo": "https://ngheloiphatday.com/uploads/thumbs/cf95bc5e9-1.jpg",
+      "meditations": [
+        {
+          "id": "cf95bc5e9",
+          "title": "Hướng Dẫn Cách Phật Tử Tại Gia Nên Tụng Kinh Gì (Rất Hay Nên Nghe)",
+          "description": "Nghe Hướng Dẫn Cách Phật Tử Tại Gia Nên Tụng Kinh Gì (Rất Hay Nên Nghe) - Nghe Kinh Phật.",
+          "photo": "https://ngheloiphatday.com/uploads/thumbs/cf95bc5e9-1.jpg",
+          "gallery": [
+            "https://ngheloiphatday.com/uploads/thumbs/cf95bc5e9-1.jpg"
+          ],
+          "audioUrl": "https://ngheloiphatday.com/wp-content/uploads/2025/03/hdcpttjntkj.mp3",
+          "category": "Nghe Kinh Phật"
+        },
+        {
+          "id": "2b27c3392",
+          "title": "Kinh Vu Lan Báo Hiếu (Thầy Bổn Hiện tụng)",
+          "description": "Nghe Kinh Vu Lan Báo Hiếu (Thầy Bổn Hiện tụng) - Nghe Kinh Phật.",
+          "photo": "https://ngheloiphatday.com/uploads/thumbs/2b27c3392-1.jpg",
+          "gallery": [
+            "https://ngheloiphatday.com/uploads/thumbs/2b27c3392-1.jpg"
+          ],
+          "audioUrl": "https://ngheloiphatday.com/wp-content/uploads/2025/03/kinhvulan-bonhien.mp3",
+          "category": "Nghe Kinh Phật"
+        },
+        {
+          "id": "2eb665407",
+          "title": "Chú Địa Tạng Vương Bồ Tát (Tiếng Phạn) Nghe Kinh Phật Tĩnh Tâm",
+          "description": "Nghe Chú Địa Tạng Vương Bồ Tát (Tiếng Phạn) Nghe Kinh Phật Tĩnh Tâm - Nghe Kinh Phật.",
+          "photo": "https://ngheloiphatday.com/uploads/thumbs/2eb665407-1.jpg",
+          "gallery": [
+            "https://ngheloiphatday.com/uploads/thumbs/2eb665407-1.jpg"
+          ],
+          "audioUrl": "https://ngheloiphatday.com/uploads/videos/64ff0baf.mp3",
+          "category": "Nghe Kinh Phật"
+        },
+        {
+          "id": "122053642",
+          "title": "Kinh Hiền Nhân Full Mp3 - Nghe kinh phật mỗi ngày",
+          "description": "Nghe Kinh Hiền Nhân Full Mp3 - Nghe kinh phật mỗi ngày - Nghe Kinh Phật.",
+          "photo": "https://ngheloiphatday.com/uploads/thumbs/122053642-1.jpg",
+          "gallery": [
+            "https://ngheloiphatday.com/uploads/thumbs/122053642-1.jpg"
+          ],
+          "audioUrl": "https://ngheloiphatday.com/uploads/videos/fc3f3656.mp3",
+          "category": "Nghe Kinh Phật"
+        },
+        {
+          "id": "5389379bb",
+          "title": "Nghe Niệm Phât HT Thích Trí Thoát Niệm Nam Mô Bổn Sư Thích Ca Mâu Ni Phật",
+          "description": "Nghe Nghe Niệm Phât HT Thích Trí Thoát Niệm Nam Mô Bổn Sư Thích Ca Mâu Ni Phật - Nghe Kinh Phật.",
+          "photo": "https://ngheloiphatday.com/uploads/thumbs/5389379bb-1.jpg",
+          "gallery": [
+            "https://ngheloiphatday.com/uploads/thumbs/5389379bb-1.jpg"
+          ],
+          "audioUrl": "https://ngheloiphatday.com/uploads/videos/26f5401b.mp3",
+          "category": "Nghe Kinh Phật"
+        },
+        {
+          "id": "a1351e724",
+          "title": "Nghe Kinh Phật Quan Âm Bồ Tát Cứu Khổ Cứu Nạn | Nghe Kinh Phật Mp3",
+          "description": "Nghe Nghe Kinh Phật Quan Âm Bồ Tát Cứu Khổ Cứu Nạn | Nghe Kinh Phật Mp3 - Nghe Kinh Phật.",
+          "photo": "https://ngheloiphatday.com/uploads/thumbs/a1351e724-1.jpg",
+          "gallery": [
+            "https://ngheloiphatday.com/uploads/thumbs/a1351e724-1.jpg"
+          ],
+          "audioUrl": "https://ngheloiphatday.com/uploads/videos/5720425f.mp3",
+          "category": "Nghe Kinh Phật"
+        },
+        {
+          "id": "d3d83e8ee",
+          "title": "Kinh A Di Đà Siêu Độ Cửu Huyền Thất Tổ - TT Thích Trí Thoát",
+          "description": "Nghe Kinh A Di Đà Siêu Độ Cửu Huyền Thất Tổ - TT Thích Trí Thoát - Nghe Kinh Phật.",
+          "photo": "https://ngheloiphatday.com/uploads/thumbs/d3d83e8ee-1.jpg",
+          "gallery": [
+            "https://ngheloiphatday.com/uploads/thumbs/d3d83e8ee-1.jpg"
+          ],
+          "audioUrl": "https://ngheloiphatday.com/uploads/videos/027640bb.mp3",
+          "category": "Nghe Kinh Phật"
+        },
+        {
+          "id": "b569d4aab",
+          "title": "Nghe kinh Niệm Phật Ba La Mật - kinh niệm phật mp3",
+          "description": "Nghe Nghe kinh Niệm Phật Ba La Mật - kinh niệm phật mp3 - Nghe Kinh Phật.",
+          "photo": "https://i.ytimg.com/vi/8Ho8G9KkbF4/mqdefault.jpg",
+          "gallery": [
+            "https://i.ytimg.com/vi/8Ho8G9KkbF4/mqdefault.jpg"
+          ],
+          "audioUrl": "https://ngheloiphatday.com/uploads/videos/262ad2f8.mp3",
+          "category": "Nghe Kinh Phật"
+        },
+        {
+          "id": "afec5f99a",
+          "title": "Niệm Danh Hiệu Quan Thế Âm Bồ Tát 108 Biến (Thích Trí Thoát) – Những Lời Phật Dạy",
+          "description": "Nghe Niệm Danh Hiệu Quan Thế Âm Bồ Tát 108 Biến (Thích Trí Thoát) – Những Lời Phật Dạy - Nghe Kinh Phật.",
+          "photo": "https://i.ytimg.com/vi/OA6XreMHoTs/mqdefault.jpg",
+          "gallery": [
+            "https://i.ytimg.com/vi/OA6XreMHoTs/mqdefault.jpg"
+          ],
+          "audioUrl": "https://ngheloiphatday.com/uploads/videos/41ee91b3.mp3",
+          "category": "Nghe Kinh Phật"
+        },
+        {
+          "id": "b8fd9474f",
+          "title": "Đời Người Ngắn Ngủi Thế Gian Vô Thường - Trích Kinh Vô Lượng Thọ Pháp Sư Tịnh Không",
+          "description": "Nghe Đời Người Ngắn Ngủi Thế Gian Vô Thường - Trích Kinh Vô Lượng Thọ Pháp Sư Tịnh Không - Nghe Kinh Phật.",
+          "photo": "https://ngheloiphatday.com/uploads/thumbs/b8fd9474f-1.jpg",
+          "gallery": [
+            "https://ngheloiphatday.com/uploads/thumbs/b8fd9474f-1.jpg"
+          ],
+          "audioUrl": "https://ngheloiphatday.com/uploads/videos/80c579ed.mp3",
+          "category": "Nghe Kinh Phật"
+        },
+        {
+          "id": "26fc9ec3e",
+          "title": "Niệm Quan Âm Bồ Tát 15 Phút Có Giấc Ngủ Ngon Và Bình An Cùng Thấy Thích Pháp Hòa",
+          "description": "Nghe Niệm Quan Âm Bồ Tát 15 Phút Có Giấc Ngủ Ngon Và Bình An Cùng Thấy Thích Pháp Hòa - Nghe Kinh Phật.",
+          "photo": "https://ngheloiphatday.com/uploads/thumbs/26fc9ec3e-1.jpg",
+          "gallery": [
+            "https://ngheloiphatday.com/uploads/thumbs/26fc9ec3e-1.jpg"
+          ],
+          "audioUrl": "https://ngheloiphatday.com/uploads/videos/cdc6549b.mp3",
+          "category": "Nghe Kinh Phật"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Truyện Phật Giáo",
+      "description": "Nghe truyện Phật giáo, chuyện nhân quả",
+      "photo": "https://ngheloiphatday.com/uploads/thumbs/8f8324acd-1.jpg",
+      "meditations": [
+        {
+          "id": "8f8324acd",
+          "title": "Câu Chuyện Địa Tạng Bồ Tát Hiện Thân Cứu độ Chúng Sanh",
+          "description": "Nghe Câu Chuyện Địa Tạng Bồ Tát Hiện Thân Cứu độ Chúng Sanh - Truyện Phật Giáo.",
+          "photo": "https://ngheloiphatday.com/uploads/thumbs/8f8324acd-1.jpg",
+          "gallery": [
+            "https://ngheloiphatday.com/uploads/thumbs/8f8324acd-1.jpg"
+          ],
+          "audioUrl": "https://ngheloiphatday.com/uploads/videos/4868ed9a.mp3",
+          "category": "Truyện Phật Giáo"
+        },
+        {
+          "id": "212fc0821",
+          "title": "Câu Chuyện Vãng Sanh Của TIỂU VƯƠNG",
+          "description": "Nghe Câu Chuyện Vãng Sanh Của TIỂU VƯƠNG - Truyện Phật Giáo.",
+          "photo": "https://ngheloiphatday.com/uploads/thumbs/212fc0821-1.jpg",
+          "gallery": [
+            "https://ngheloiphatday.com/uploads/thumbs/212fc0821-1.jpg"
+          ],
+          "audioUrl": "https://ngheloiphatday.com/uploads/videos/7ee368d9.mp3",
+          "category": "Truyện Phật Giáo"
+        },
+        {
+          "id": "cbaa2c13f",
+          "title": "Câu Chuyện Sám Hối Tu Hành Được Vãng Sanh Của Người Từng Làm Điều Bất Thiện",
+          "description": "Nghe Câu Chuyện Sám Hối Tu Hành Được Vãng Sanh Của Người Từng Làm Điều Bất Thiện - Truyện Phật Giáo.",
+          "photo": "https://ngheloiphatday.com/uploads/thumbs/cbaa2c13f-1.jpg",
+          "gallery": [
+            "https://ngheloiphatday.com/uploads/thumbs/cbaa2c13f-1.jpg"
+          ],
+          "audioUrl": "https://ngheloiphatday.com/uploads/videos/d1032112.mp3",
+          "category": "Truyện Phật Giáo"
+        },
+        {
+          "id": "1931de8e0",
+          "title": "Cách Báo Hiếu Công Ơn Cha Mẹ Sinh Thành Để Hưởng Nhiều Phước Báu",
+          "description": "Nghe Cách Báo Hiếu Công Ơn Cha Mẹ Sinh Thành Để Hưởng Nhiều Phước Báu - Truyện Phật Giáo.",
+          "photo": "https://ngheloiphatday.com/uploads/thumbs/1931de8e0-1.jpg",
+          "gallery": [
+            "https://ngheloiphatday.com/uploads/thumbs/1931de8e0-1.jpg"
+          ],
+          "audioUrl": "https://ngheloiphatday.com/uploads/videos/a2b9e0d4.mp3",
+          "category": "Truyện Phật Giáo"
+        },
+        {
+          "id": "58431875c",
+          "title": "Sự Tích Quan Âm Bồ Tát Sinh Ra Ở Việt Nam - Nghe Truyện Phật Giáo",
+          "description": "Nghe Sự Tích Quan Âm Bồ Tát Sinh Ra Ở Việt Nam - Nghe Truyện Phật Giáo - Truyện Phật Giáo.",
+          "photo": "https://ngheloiphatday.com/uploads/thumbs/58431875c-1.jpg",
+          "gallery": [
+            "https://ngheloiphatday.com/uploads/thumbs/58431875c-1.jpg"
+          ],
+          "audioUrl": "https://ngheloiphatday.com/uploads/videos/6ac9759f.mp3",
+          "category": "Truyện Phật Giáo"
+        },
+        {
+          "id": "5a90d5761",
+          "title": "Nhân Quả Và Số Phận Giàu Nghèo - Nghe Kể Truyện Phật Giáo Đêm Khuya",
+          "description": "Nghe Nhân Quả Và Số Phận Giàu Nghèo - Nghe Kể Truyện Phật Giáo Đêm Khuya - Truyện Phật Giáo.",
+          "photo": "https://ngheloiphatday.com/uploads/thumbs/5a90d5761-1.jpg",
+          "gallery": [
+            "https://ngheloiphatday.com/uploads/thumbs/5a90d5761-1.jpg"
+          ],
+          "audioUrl": "https://ngheloiphatday.com/uploads/videos/09a7558f.mp3",
+          "category": "Truyện Phật Giáo"
+        },
+        {
+          "id": "243a606d7",
+          "title": "Nghe Kể Truyện Phật Giáo Đêm Khuya - Họa Từ Miệng Mà Ra",
+          "description": "Nghe Nghe Kể Truyện Phật Giáo Đêm Khuya - Họa Từ Miệng Mà Ra - Truyện Phật Giáo.",
+          "photo": "https://ngheloiphatday.com/uploads/thumbs/243a606d7-1.jpg",
+          "gallery": [
+            "https://ngheloiphatday.com/uploads/thumbs/243a606d7-1.jpg"
+          ],
+          "audioUrl": "https://ngheloiphatday.com/uploads/videos/73d735be.mp3",
+          "category": "Truyện Phật Giáo"
+        },
+        {
+          "id": "e16719e4e",
+          "title": "6 Câu Chuyện Nhân Quả Phật Giáo Chọn Lọc",
+          "description": "Nghe 6 Câu Chuyện Nhân Quả Phật Giáo Chọn Lọc - Truyện Phật Giáo.",
+          "photo": "https://ngheloiphatday.com/uploads/thumbs/e16719e4e-1.jpg",
+          "gallery": [
+            "https://ngheloiphatday.com/uploads/thumbs/e16719e4e-1.jpg"
+          ],
+          "audioUrl": "https://ngheloiphatday.com/uploads/videos/9461ebb8.mp3",
+          "category": "Truyện Phật Giáo"
+        },
+        {
+          "id": "91f5e30cb",
+          "title": "Truyện Phật Giáo Đêm Khuya Nghe Tĩnh Tâm An Nhiên Dễ Ngủ",
+          "description": "Nghe Truyện Phật Giáo Đêm Khuya Nghe Tĩnh Tâm An Nhiên Dễ Ngủ - Truyện Phật Giáo.",
+          "photo": "https://ngheloiphatday.com/uploads/thumbs/91f5e30cb-1.jpg",
+          "gallery": [
+            "https://ngheloiphatday.com/uploads/thumbs/91f5e30cb-1.jpg"
+          ],
+          "audioUrl": "https://ngheloiphatday.com/wp-content/uploads/2025/04/8tamannhunc.mp3",
+          "category": "Truyện Phật Giáo"
+        },
+        {
+          "id": "52bf90b3d",
+          "title": "Những Câu Truyện Phật Giáo Ý Nghĩa Sâu Sắc Mang Lại Bài Học Bổ Ích",
+          "description": "Nghe Những Câu Truyện Phật Giáo Ý Nghĩa Sâu Sắc Mang Lại Bài Học Bổ Ích - Truyện Phật Giáo.",
+          "photo": "https://ngheloiphatday.com/uploads/thumbs/52bf90b3d-1.jpg",
+          "gallery": [
+            "https://ngheloiphatday.com/uploads/thumbs/52bf90b3d-1.jpg"
+          ],
+          "audioUrl": "https://ngheloiphatday.com/wp-content/uploads/2025/04/nhuntpgbaihoc.mp3",
+          "category": "Truyện Phật Giáo"
+        },
+        {
+          "id": "d6d5b232d",
+          "title": "12 Câu Chuyện Phật Giáo Ý Nghĩa Nên Nghe Mỗi Ngày Trước Khi Ngủ - Câu Chuyện Phật Giáo Mp3",
+          "description": "Nghe 12 Câu Chuyện Phật Giáo Ý Nghĩa Nên Nghe Mỗi Ngày Trước Khi Ngủ - Câu Chuyện Phật Giáo Mp3 - Truyện Phật Giáo.",
+          "photo": "https://ngheloiphatday.com/uploads/thumbs/d6d5b232d-1.jpg",
+          "gallery": [
+            "https://ngheloiphatday.com/uploads/thumbs/d6d5b232d-1.jpg"
+          ],
+          "audioUrl": "https://ngheloiphatday.com/uploads/videos/d6e4358d.mp3",
+          "category": "Truyện Phật Giáo"
+        },
+        {
+          "id": "5a6761d7e",
+          "title": "Những Câu Chuyện Phật Giáo Ý Nghĩa Nghe Giúp Tâm An Nhiên - truyen phat giao mp3",
+          "description": "Nghe Những Câu Chuyện Phật Giáo Ý Nghĩa Nghe Giúp Tâm An Nhiên - truyen phat giao mp3 - Truyện Phật Giáo.",
+          "photo": "https://ngheloiphatday.com/uploads/thumbs/5a6761d7e-1.jpg",
+          "gallery": [
+            "https://ngheloiphatday.com/uploads/thumbs/5a6761d7e-1.jpg"
+          ],
+          "audioUrl": "https://ngheloiphatday.com/uploads/videos/d9e529f8.mp3",
+          "category": "Truyện Phật Giáo"
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Lời Phật Dạy",
+      "description": "Nghe lời Phật dạy, pháp thoại",
+      "photo": "https://ngheloiphatday.com/uploads/thumbs/ac153fc2a-1.jpg",
+      "meditations": [
+        {
+          "id": "ac153fc2a",
+          "title": "Vì Sao Nên Cúng Rằm Tháng 7 Trước Ngày 15 Âm Lịch",
+          "description": "Nghe Vì Sao Nên Cúng Rằm Tháng 7 Trước Ngày 15 Âm Lịch - Lời Phật Dạy.",
+          "photo": "https://ngheloiphatday.com/uploads/thumbs/ac153fc2a-1.jpg",
+          "gallery": [
+            "https://ngheloiphatday.com/uploads/thumbs/ac153fc2a-1.jpg"
+          ],
+          "audioUrl": "https://ngheloiphatday.com/uploads/videos/0d5bc905.mp3",
+          "category": "Lời Phật Dạy"
+        },
+        {
+          "id": "b9b58b48f",
+          "title": "Mỗi Đứa Con Là Một Nghiệp Duyên",
+          "description": "Nghe Mỗi Đứa Con Là Một Nghiệp Duyên - Lời Phật Dạy.",
+          "photo": "https://ngheloiphatday.com/uploads/thumbs/b9b58b48f-1.jpg",
+          "gallery": [
+            "https://ngheloiphatday.com/uploads/thumbs/b9b58b48f-1.jpg"
+          ],
+          "audioUrl": "https://ngheloiphatday.com/uploads/videos/404f6301.mp3",
+          "category": "Lời Phật Dạy"
+        },
+        {
+          "id": "7f6a851af",
+          "title": "LỜI PHẬT DẠY Con Đường Đời Có Gì Vui ?",
+          "description": "Nghe LỜI PHẬT DẠY Con Đường Đời Có Gì Vui ? - Lời Phật Dạy.",
+          "photo": "https://ngheloiphatday.com/uploads/thumbs/7f6a851af-1.jpg",
+          "gallery": [
+            "https://ngheloiphatday.com/uploads/thumbs/7f6a851af-1.jpg"
+          ],
+          "audioUrl": "https://ngheloiphatday.com/wp-content/uploads/2025/04/conduongdoi.mp3",
+          "category": "Lời Phật Dạy"
+        },
+        {
+          "id": "6307fb40a",
+          "title": "Những Kiếp Nạn Của Đức Phật Từng Vượt Qua",
+          "description": "Nghe Những Kiếp Nạn Của Đức Phật Từng Vượt Qua - Lời Phật Dạy.",
+          "photo": "https://ngheloiphatday.com/uploads/thumbs/6307fb40a-1.jpg",
+          "gallery": [
+            "https://ngheloiphatday.com/uploads/thumbs/6307fb40a-1.jpg"
+          ],
+          "audioUrl": "https://ngheloiphatday.com/uploads/videos/e8d7ca63.mp3",
+          "category": "Lời Phật Dạy"
+        },
+        {
+          "id": "f04fbc7a4",
+          "title": "Duyên Tiền Kiếp Có Thật? Nghe Lời Phật Dạy",
+          "description": "Nghe Duyên Tiền Kiếp Có Thật? Nghe Lời Phật Dạy - Lời Phật Dạy.",
+          "photo": "https://ngheloiphatday.com/uploads/thumbs/f04fbc7a4-1.jpg",
+          "gallery": [
+            "https://ngheloiphatday.com/uploads/thumbs/f04fbc7a4-1.jpg"
+          ],
+          "audioUrl": "https://ngheloiphatday.com/uploads/videos/30e75f99.mp3",
+          "category": "Lời Phật Dạy"
+        },
+        {
+          "id": "8e1bb4bdd",
+          "title": "Nghe Kinh Phật Ngày Rằm Cầu Bình An Sức Khỏe Tĩnh Tâm Thoải Mái",
+          "description": "Nghe Nghe Kinh Phật Ngày Rằm Cầu Bình An Sức Khỏe Tĩnh Tâm Thoải Mái - Lời Phật Dạy.",
+          "photo": "https://ngheloiphatday.com/uploads/thumbs/8e1bb4bdd-1.jpg",
+          "gallery": [
+            "https://ngheloiphatday.com/uploads/thumbs/8e1bb4bdd-1.jpg"
+          ],
+          "audioUrl": "https://ngheloiphatday.com/uploads/videos/f3f44e33.mp3",
+          "category": "Lời Phật Dạy"
+        },
+        {
+          "id": "5bce192be",
+          "title": "Truyện Cổ Phật Giáo Chọn Lọc Nghe Truyện Phật Giáo Mp3",
+          "description": "Nghe Truyện Cổ Phật Giáo Chọn Lọc Nghe Truyện Phật Giáo Mp3 - Lời Phật Dạy.",
+          "photo": "https://www.ngheloiphatday.com/uploads/thumbs/5bce192be-1.jpg",
+          "gallery": [
+            "https://www.ngheloiphatday.com/uploads/thumbs/5bce192be-1.jpg"
+          ],
+          "audioUrl": "https://ngheloiphatday.com/uploads/videos/af174345.mp3",
+          "category": "Lời Phật Dạy"
+        },
+        {
+          "id": "a6c11b84f",
+          "title": "Lời Phật Dạy Về Nhân Quả - Đêm Khó Ngủ Nghe Lời Phật Dạy",
+          "description": "Nghe Lời Phật Dạy Về Nhân Quả - Đêm Khó Ngủ Nghe Lời Phật Dạy - Lời Phật Dạy.",
+          "photo": "https://ngheloiphatday.com/uploads/thumbs/a6c11b84f-1.jpg",
+          "gallery": [
+            "https://ngheloiphatday.com/uploads/thumbs/a6c11b84f-1.jpg"
+          ],
+          "audioUrl": "https://ngheloiphatday.com/uploads/videos/775899f6.mp3",
+          "category": "Lời Phật Dạy"
+        },
+        {
+          "id": "ed088577b",
+          "title": "Lời Phật Dạy Bình Tĩnh Sống Để Bình An Giữa Dòng Đời Vạn Biến",
+          "description": "Nghe Lời Phật Dạy Bình Tĩnh Sống Để Bình An Giữa Dòng Đời Vạn Biến - Lời Phật Dạy.",
+          "photo": "https://ngheloiphatday.com/uploads/thumbs/ed088577b-1.jpg",
+          "gallery": [
+            "https://ngheloiphatday.com/uploads/thumbs/ed088577b-1.jpg"
+          ],
+          "audioUrl": "https://ngheloiphatday.com/uploads/videos/edfa4165.mp3",
+          "category": "Lời Phật Dạy"
+        },
+        {
+          "id": "405e3b3d4",
+          "title": "Truyện Phật Giáo Hay Và Ý Nghĩa Nghe Tĩnh Tâm Ngủ Ngon Sâu Giấc",
+          "description": "Nghe Truyện Phật Giáo Hay Và Ý Nghĩa Nghe Tĩnh Tâm Ngủ Ngon Sâu Giấc - Lời Phật Dạy.",
+          "photo": "https://ngheloiphatday.com/uploads/thumbs/405e3b3d4-1.jpg",
+          "gallery": [
+            "https://ngheloiphatday.com/uploads/thumbs/405e3b3d4-1.jpg"
+          ],
+          "audioUrl": "https://ngheloiphatday.com/uploads/videos/f8d73bb6.mp3",
+          "category": "Lời Phật Dạy"
+        },
+        {
+          "id": "882183e0c",
+          "title": "Lời Phật Dạy Về Chữ Hiếu Công Ơn Cha Mẹ Nghe Để Hiểu Và Hành Động",
+          "description": "Nghe Lời Phật Dạy Về Chữ Hiếu Công Ơn Cha Mẹ Nghe Để Hiểu Và Hành Động - Lời Phật Dạy.",
+          "photo": "https://ngheloiphatday.com/uploads/thumbs/882183e0c-1.jpg",
+          "gallery": [
+            "https://ngheloiphatday.com/uploads/thumbs/882183e0c-1.jpg"
+          ],
+          "audioUrl": "https://ngheloiphatday.com/uploads/videos/d48ef1ea.mp3",
+          "category": "Lời Phật Dạy"
+        },
+        {
+          "id": "482fd2e74",
+          "title": "Đêm Khó Ngủ Nghe Truyện Phật Giáo Ý Nghĩa Giúp Thoải Mái Dễ Ngủ",
+          "description": "Nghe Đêm Khó Ngủ Nghe Truyện Phật Giáo Ý Nghĩa Giúp Thoải Mái Dễ Ngủ - Lời Phật Dạy.",
+          "photo": "https://www.ngheloiphatday.com/uploads/thumbs/482fd2e74-1.jpg",
+          "gallery": [
+            "https://www.ngheloiphatday.com/uploads/thumbs/482fd2e74-1.jpg"
+          ],
+          "audioUrl": "https://ngheloiphatday.com/uploads/videos/781137c1.mp3",
+          "category": "Lời Phật Dạy"
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "title": "Nhạc Thiền Phật Giáo",
+      "description": "Nghe nhạc thiền Phật giáo, tĩnh tâm",
+      "photo": "https://ngheloiphatday.com/uploads/thumbs/ed42c7dca-1.jpg",
+      "meditations": [
+        {
+          "id": "ed42c7dca",
+          "title": "Quán Âm Thập Nhất Diện Nhạc Thiền Nhạc Phật - Giai Điệu Tỉnh Thức Từ Bi",
+          "description": "Nghe Quán Âm Thập Nhất Diện Nhạc Thiền Nhạc Phật - Giai Điệu Tỉnh Thức Từ Bi - Nhạc Thiền Phật Giáo.",
+          "photo": "https://ngheloiphatday.com/uploads/thumbs/ed42c7dca-1.jpg",
+          "gallery": [
+            "https://ngheloiphatday.com/uploads/thumbs/ed42c7dca-1.jpg"
+          ],
+          "audioUrl": "https://ngheloiphatday.com/uploads/videos/f4c92418.mp3",
+          "category": "Nhạc Thiền Phật Giáo"
+        },
+        {
+          "id": "7d74f43fe",
+          "title": "30 Phút Nhạc Lời Phật Dạy",
+          "description": "Nghe 30 Phút Nhạc Lời Phật Dạy - Nhạc Thiền Phật Giáo.",
+          "photo": "https://ngheloiphatday.com/uploads/thumbs/7d74f43fe-1.jpg",
+          "gallery": [
+            "https://ngheloiphatday.com/uploads/thumbs/7d74f43fe-1.jpg"
+          ],
+          "audioUrl": "https://ngheloiphatday.com/uploads/videos/57cdee96.mp3",
+          "category": "Nhạc Thiền Phật Giáo"
+        },
+        {
+          "id": "7da593171",
+          "title": "Nhạc Thiền định giúp tâm trí an nhiên cuộc đời hạnh phúc",
+          "description": "Nghe Nhạc Thiền định giúp tâm trí an nhiên cuộc đời hạnh phúc - Nhạc Thiền Phật Giáo.",
+          "photo": "https://ngheloiphatday.com/uploads/thumbs/7da593171-1.jpg",
+          "gallery": [
+            "https://ngheloiphatday.com/uploads/thumbs/7da593171-1.jpg"
+          ],
+          "audioUrl": "https://ngheloiphatday.com/uploads/videos/66b79024.mp3",
+          "category": "Nhạc Thiền Phật Giáo"
+        },
+        {
+          "id": "5eca1e956",
+          "title": "Chú Đại Bi Mp3 Nhạc Không Lời",
+          "description": "Nghe Chú Đại Bi Mp3 Nhạc Không Lời - Nhạc Thiền Phật Giáo.",
+          "photo": "https://ngheloiphatday.com/uploads/thumbs/5eca1e956-1.jpg",
+          "gallery": [
+            "https://ngheloiphatday.com/uploads/thumbs/5eca1e956-1.jpg"
+          ],
+          "audioUrl": "https://ngheloiphatday.com/wp-content/uploads/2025/05/chudaibinklh.mp3",
+          "category": "Nhạc Thiền Phật Giáo"
+        },
+        {
+          "id": "b2f733e41",
+          "title": "Nhạc Thiền, Niệm Phật Không Lời Sâu Lắng Thư Giãn Buổi Sáng",
+          "description": "Nghe Nhạc Thiền, Niệm Phật Không Lời Sâu Lắng Thư Giãn Buổi Sáng - Nhạc Thiền Phật Giáo.",
+          "photo": "https://ngheloiphatday.com/uploads/thumbs/b2f733e41-1.jpg",
+          "gallery": [
+            "https://ngheloiphatday.com/uploads/thumbs/b2f733e41-1.jpg"
+          ],
+          "audioUrl": "https://ngheloiphatday.com/wp-content/uploads/2025/04/nhacphansaulang.mp3",
+          "category": "Nhạc Thiền Phật Giáo"
+        },
+        {
+          "id": "4a96c642c",
+          "title": "Trường Ca Phật Sử (Ca sĩ Bảo Yến, Nhã Phương, Quốc Dũng) - Nhạc Phật Giáo Hay Nhất",
+          "description": "Nghe Trường Ca Phật Sử (Ca sĩ Bảo Yến, Nhã Phương, Quốc Dũng) - Nhạc Phật Giáo Hay Nhất - Nhạc Thiền Phật Giáo.",
+          "photo": "https://ngheloiphatday.com/uploads/thumbs/4a96c642c-1.jpg",
+          "gallery": [
+            "https://ngheloiphatday.com/uploads/thumbs/4a96c642c-1.jpg"
+          ],
+          "audioUrl": "https://ngheloiphatday.com/wp-content/uploads/2025/03/truongcaphatsu.mp3",
+          "category": "Nhạc Thiền Phật Giáo"
+        },
+        {
+          "id": "d6111eb78",
+          "title": "Trường Ca Kinh Vu Lan - Nghe Nhạc Nghe Kinh Phật Mp3",
+          "description": "Nghe Trường Ca Kinh Vu Lan - Nghe Nhạc Nghe Kinh Phật Mp3 - Nhạc Thiền Phật Giáo.",
+          "photo": "https://ngheloiphatday.com/uploads/thumbs/d6111eb78-1.jpg",
+          "gallery": [
+            "https://ngheloiphatday.com/uploads/thumbs/d6111eb78-1.jpg"
+          ],
+          "audioUrl": "https://ngheloiphatday.com/wp-content/uploads/2025/03/truongcakinhvulan.mp3",
+          "category": "Nhạc Thiền Phật Giáo"
+        },
+        {
+          "id": "6c85a7919",
+          "title": "Nam Mô Quán Thế Âm Bồ Tát LK Nhạc Phật Giáo Có Lời Thích Nữ Chúc Hiếu",
+          "description": "Nghe Nam Mô Quán Thế Âm Bồ Tát LK Nhạc Phật Giáo Có Lời Thích Nữ Chúc Hiếu - Nhạc Thiền Phật Giáo.",
+          "photo": "https://ngheloiphatday.com/uploads/thumbs/6c85a7919-1.jpg",
+          "gallery": [
+            "https://ngheloiphatday.com/uploads/thumbs/6c85a7919-1.jpg"
+          ],
+          "audioUrl": "https://ngheloiphatday.com/wp-content/uploads/2025/03/6c85a7919.mp3",
+          "category": "Nhạc Thiền Phật Giáo"
+        },
+        {
+          "id": "297b2ab70",
+          "title": "Album Nhạc Phật Giáo Hay Nhất Mp3",
+          "description": "Nghe Album Nhạc Phật Giáo Hay Nhất Mp3 - Nhạc Thiền Phật Giáo.",
+          "photo": "https://ngheloiphatday.com/uploads/thumbs/297b2ab70-1.jpg",
+          "gallery": [
+            "https://ngheloiphatday.com/uploads/thumbs/297b2ab70-1.jpg"
+          ],
+          "audioUrl": "https://ngheloiphatday.com/uploads/videos/cdf7da00.mp3",
+          "category": "Nhạc Thiền Phật Giáo"
+        },
+        {
+          "id": "8479221e1",
+          "title": "Nhạc Niệm Nam Mô Bổn Sư Thích Ca Mâu Ni Phật Mp3",
+          "description": "Nghe Nhạc Niệm Nam Mô Bổn Sư Thích Ca Mâu Ni Phật Mp3 - Nhạc Thiền Phật Giáo.",
+          "photo": "https://ngheloiphatday.com/uploads/thumbs/8479221e1-1.jpg",
+          "gallery": [
+            "https://ngheloiphatday.com/uploads/thumbs/8479221e1-1.jpg"
+          ],
+          "audioUrl": "https://ngheloiphatday.com/uploads/videos/fc7a2322.mp3",
+          "category": "Nhạc Thiền Phật Giáo"
+        },
+        {
+          "id": "1b0a0f8e4",
+          "title": "Nam Mô Quan Thế Âm Bồ Tát Thanh tịnh, nhẹ nhàng, bình an - nhạc niệm phật mp3",
+          "description": "Nghe Nam Mô Quan Thế Âm Bồ Tát Thanh tịnh, nhẹ nhàng, bình an - nhạc niệm phật mp3 - Nhạc Thiền Phật Giáo.",
+          "photo": "https://i.ytimg.com/vi/h3o3swDQpRE/mqdefault.jpg",
+          "gallery": [
+            "https://i.ytimg.com/vi/h3o3swDQpRE/mqdefault.jpg"
+          ],
+          "audioUrl": "https://ngheloiphatday.com/uploads/videos/ddfcc1f9.mp3",
+          "category": "Nhạc Thiền Phật Giáo"
+        },
+        {
+          "id": "a96215f21",
+          "title": "NHẠC THIỀN TĨNH TÂM AN NHIÊN TỰ TẠI - nhạc niệm phật mp3",
+          "description": "Nghe NHẠC THIỀN TĨNH TÂM AN NHIÊN TỰ TẠI - nhạc niệm phật mp3 - Nhạc Thiền Phật Giáo.",
+          "photo": "https://i.ytimg.com/vi/5FCcXCchXDk/mqdefault.jpg",
+          "gallery": [
+            "https://i.ytimg.com/vi/5FCcXCchXDk/mqdefault.jpg"
+          ],
+          "audioUrl": "https://ngheloiphatday.com/uploads/videos/fb9541ea.mp3",
+          "category": "Nhạc Thiền Phật Giáo"
+        }
+      ]
+    }
+  ],
+  "quotes": [
+    {
+      "id": "1",
+      "quote": "Một đóa hoa cho ngày mới hạnh phúc. Một lời chúc cho vạn sự bình an",
+      "author": "",
+      "photo": "https://i.pinimg.com/originals/d5/a9/a0/d5a9a03e8c5cbd4d694a7ce3645aae6d.jpg"
+    },
+    {
+      "id": "2",
+      "quote": "Chào ngày mới Bình yên và Hạnh phúc!",
+      "author": "Tâm bình",
+      "photo": "https://i.pinimg.com/originals/c0/b0/83/c0b0839e705d8fe469ef3e4c850924ae.jpg"
+    },
+    {
+      "id": "4",
+      "quote": "Bình yên là một dạng của hạnh phúc",
+      "author": "",
+      "photo": "https://lamvuon.net/wp-content/uploads/2021/08/cay-hoa-danh-danh-thumb.jpg"
+    },
+    {
+      "id": "5",
+      "quote": "Thấy không hoa lá còn cười. Huống chi ta phải làm người buồn thiu?",
+      "author": "Bình yên là một dạng của hạnh phúc",
+      "photo": "https://hoatuoi360.vn/uploads/file/Baiviet2024/hoa-sen-dep-nhat-the-gioi.jpg"
+    },
+    {
+      "id": "6",
+      "quote": "Sau tất cả...được sống thanh thản và bình yên với tâm hồn của mình đã là một điều may mắn giữa cuộc đời này",
+      "author": "Bình yên là một dạng của hạnh phúc",
+      "photo": "https://truongthinh.info/wp-content/uploads/2021/12/22/10/20-hinh-anh-hoa-dao-ngay-tet-dep-mung-nam-moi-11.jpg"
+    }
+  ]
+}
